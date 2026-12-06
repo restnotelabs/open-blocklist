@@ -1,0 +1,87 @@
+# Title: Stillguard open blocklist - ai-images (domains)
+# Description: Category A only: AI nudify / undress and NSFW AI image generators (core tier)
+# Version: 2026.12.05
+# Last modified: 2026-12-06
+# Entries: 74
+# License: CC0-1.0 (public domain dedication). Includes data from
+#   Aegis blocklist (CC0-1.0) and The Block List Project (Unlicense/MIT;
+#   porn list, commit 4f5fb53d, 2026-07-18, cleaned: tools/clean_blp.py).
+#   See sources.md and LICENSE-THIRD-PARTY in the repository.
+# Homepage: https://stillguard.restnotelabs.com/lists/
+# False positive? Email hello@restnotelabs.com.
+# This list blocks access; it is not a judgement of anyone who uses these sites.
+#
+adultdeepfakes.com
+ai-porn-generator.com
+ai-porn.ai
+ai-porngen.com
+ai-undress.ai
+aideepnude.com
+aifaceswapporn.com
+aihentai.ai
+aihentai.co
+aihentai.wtf
+ainsfwgenerator.online
+ainudes.io
+ainudez.com
+aiporn-generator.com
+aiporn.com
+aiporn.net
+aipornhub.net
+aiundress.cc
+cloth-off.ai
+cloth-off.io
+clothes-remover.com
+clothoff.app
+clothoff.info
+clothoff.net
+createporn.com
+deepfakeporn.net
+deepfakesweb.com
+deepnude.ai
+deepnude.com
+deepnudenow.com
+deepswap.ai
+drawnudes.com
+dreampress.ai
+faceswapporn.ai
+hentaigen.ai
+mrdeepfakes.com
+nsfw.ai
+nsfwai.world
+nsfwartgenerator.ai
+nudeai.com
+nudes.ai
+nudify.me
+nudify.net
+nudify.online
+nudify.vip
+nudifyai.com
+nudifyer.com
+pornai.com
+pornderful.ai
+porngpt.ai
+pornify.cc
+pornifyai.com
+pornimagegenerator.com
+pornjourney.app
+pornmake.ai
+pornmaker.ai
+pornpen.art
+pornworks.ai
+promptchan.com
+seduced.ai
+sexy.ai
+soulgen.ai
+soulgen.net
+sugarlab.ai
+undress.ai
+undress.app
+undress.cc
+undress.love
+undress.zone
+undressai.app
+undressai.com
+undressai.tools
+undressapp.ai
+undressbaby.com

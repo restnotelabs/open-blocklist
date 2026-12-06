@@ -1,0 +1,77 @@
+# Title: Stillguard open blocklist - erotica (hosts)
+# Description: Category C only: Audio and written erotica platforms (core tier)
+# Version: 2026.12.05
+# Last modified: 2026-12-06
+# Entries: 32
+# License: CC0-1.0 (public domain dedication). Includes data from
+#   Aegis blocklist (CC0-1.0) and The Block List Project (Unlicense/MIT;
+#   porn list, commit 4f5fb53d, 2026-07-18, cleaned: tools/clean_blp.py).
+#   See sources.md and LICENSE-THIRD-PARTY in the repository.
+# Homepage: https://stillguard.restnotelabs.com/lists/
+# False positive? Email hello@restnotelabs.com.
+# This list blocks access; it is not a judgement of anyone who uses these sites.
+#
+0.0.0.0 1sexstories.com
+0.0.0.0 www.1sexstories.com
+0.0.0.0 99eroticstories.com
+0.0.0.0 www.99eroticstories.com
+0.0.0.0 adult-fanfiction.org
+0.0.0.0 www.adult-fanfiction.org
+0.0.0.0 adultfanfiction.org
+0.0.0.0 www.adultfanfiction.org
+0.0.0.0 aierotica.com
+0.0.0.0 www.aierotica.com
+0.0.0.0 audiodesires.com
+0.0.0.0 www.audiodesires.com
+0.0.0.0 audioerotica.com
+0.0.0.0 www.audioerotica.com
+0.0.0.0 bdsmlibrary.com
+0.0.0.0 www.bdsmlibrary.com
+0.0.0.0 bellesa.co
+0.0.0.0 www.bellesa.co
+0.0.0.0 bloomstories.com
+0.0.0.0 www.bloomstories.com
+0.0.0.0 chyoa.com
+0.0.0.0 www.chyoa.com
+0.0.0.0 dipseastories.com
+0.0.0.0 www.dipseastories.com
+0.0.0.0 eroticastories.com
+0.0.0.0 www.eroticastories.com
+0.0.0.0 eroticaudio.com
+0.0.0.0 www.eroticaudio.com
+0.0.0.0 eroticstories.com
+0.0.0.0 www.eroticstories.com
+0.0.0.0 femtasy.com
+0.0.0.0 www.femtasy.com
+0.0.0.0 fictionmania.tv
+0.0.0.0 www.fictionmania.tv
+0.0.0.0 freesexstories.com
+0.0.0.0 www.freesexstories.com
+0.0.0.0 hentai-foundry.com
+0.0.0.0 www.hentai-foundry.com
+0.0.0.0 indiansexstories2.net
+0.0.0.0 www.indiansexstories2.net
+0.0.0.0 literotica.com
+0.0.0.0 www.literotica.com
+0.0.0.0 lushstories.com
+0.0.0.0 www.lushstories.com
+0.0.0.0 mcstories.com
+0.0.0.0 www.mcstories.com
+0.0.0.0 naughtystories.com
+0.0.0.0 www.naughtystories.com
+0.0.0.0 nifty.org
+0.0.0.0 www.nifty.org
+0.0.0.0 sexstories.com
+0.0.0.0 www.sexstories.com
+0.0.0.0 sexstories.net
+0.0.0.0 www.sexstories.net
+0.0.0.0 sexstoriespost.com
+0.0.0.0 www.sexstoriespost.com
+0.0.0.0 sexstory.cc
+0.0.0.0 www.sexstory.cc
+0.0.0.0 soundgasm.net
+0.0.0.0 www.soundgasm.net
+0.0.0.0 storiesonline.net
+0.0.0.0 www.storiesonline.net
+0.0.0.0 tryquinn.com
+0.0.0.0 www.tryquinn.com

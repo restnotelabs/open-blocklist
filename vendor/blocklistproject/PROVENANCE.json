@@ -1,0 +1,20 @@
+{
+ "name": "The Block List Project - porn list, no-leading-IP domain format",
+ "repository": "https://github.com/blocklistproject/Lists",
+ "path": "alt-version/porn-nl.txt",
+ "source_url": "https://raw.githubusercontent.com/blocklistproject/Lists/4f5fb53d6c5c2ed75d5378cdee12f640b0f6f2c7/alt-version/porn-nl.txt",
+ "commit": "4f5fb53d6c5c2ed75d5378cdee12f640b0f6f2c7",
+ "commit_date": "2026-07-18T01:36:53Z",
+ "commit_note": "latest commit touching alt-version/porn-nl.txt (GitHub API, 2026-12-05); repo main HEAD at download: ee3bdbaddf49c756cf3340bb2e6a9dee5282d1c6 (2026-07-20T13:05:33Z)",
+ "list_header_last_modified": "2026-07-18 01:36:51 UTC",
+ "list_header_entries": "953,393",
+ "list_header_license": "MIT",
+ "repository_license": "The Unlicense (SPDX: Unlicense), per GitHub licence API and LICENSE file at the same commit; copy in LICENSE.upstream.txt",
+ "downloaded": "2026-12-05",
+ "bytes": 18467911,
+ "sha256": "5e876678921406025032ac6fa9908cfce98216f6af0f7c0cd8e74a334b232dd4",
+ "git_blob_sha1": "63c8de2be131cd4b0b23db1f1c28128780fbb1d5",
+ "git_blob_matches_github_contents_api": true,
+ "handling": "Treated as untrusted data: parsed as text by tools/clean_blp.py (python3 -I); nothing in it was executed.",
+ "approved_by": "owner (approved download in chat, 2026-12-05)"
+}

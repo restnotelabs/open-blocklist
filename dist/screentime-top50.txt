@@ -1,0 +1,63 @@
+# Stillguard open blocklist - Apple Screen Time short list
+# Version: 2026.12.05  Last modified: 2026-12-06  Entries: 50
+# Type these by hand into Screen Time's blocked-websites list:
+#   iOS/iPadOS 26: Settings > Screen Time > Content & Privacy Restrictions >
+#     App Store, Media, Web, & Games > Web Content > Limit Adult Websites >
+#     Never Allow > Add Website
+#   macOS 26: System Settings > Screen Time > Content & Privacy >
+#     App Store, Media, Web, & Games > Safari: Limit Adult Websites > Customize
+# We keep this short on purpose: entering sites by hand is slow, and long custom
+# lists have been reported to misbehave. Apple does not publish a limit (unverified).
+# Apple's own adult filter already covers many mainstream porn sites; this list adds
+# AI and erotica sites it may miss. License: CC0-1.0.
+#
+clothoff.net    # A
+clothoff.app    # A
+undress.app    # A
+undress.cc    # A
+undress.love    # A
+nudify.online    # A
+deepswap.ai    # A
+soulgen.net    # A
+pornify.cc    # A
+seduced.ai    # A
+createporn.com    # A
+drawnudes.com    # A
+undressbaby.com    # A
+deepfakesweb.com    # A
+mrdeepfakes.com    # A
+adultdeepfakes.com    # A
+candy.ai    # B
+spicychat.ai    # B
+crushon.ai    # B
+janitorai.com    # B
+muah.ai    # B
+chub.ai    # B
+dreamgf.ai    # B
+kupid.ai    # B
+nastia.ai    # B
+ourdream.ai    # B
+joi.com    # B
+secrets.ai    # B
+botify.ai    # B
+joyland.ai    # B
+pephop.ai    # B
+nsfwcharacter.ai    # B
+lovescape.com    # B
+girlfriendgpt.com    # B
+xotic.ai    # B
+literotica.com    # C
+sexstories.com    # C
+lushstories.com    # C
+storiesonline.net    # C
+nifty.org    # C
+chyoa.com    # C
+mcstories.com    # C
+soundgasm.net    # C
+dipseastories.com    # C
+tryquinn.com    # C
+audiodesires.com    # C
+femtasy.com    # C
+bellesa.co    # C
+adult-fanfiction.org    # C
+dopple.ai    # B

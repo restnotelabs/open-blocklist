@@ -1,0 +1,30 @@
+Third-party data included in this list
+======================================
+
+1. Aegis blocklist, category "ai-adult"
+   https://github.com/0xDarkMatter/aegis-blocklist (categories/ai-adult.txt, generated 2026-05-14)
+   License: CC0 1.0 Universal. No attribution required; credited here anyway.
+
+2. The Block List Project, "porn" list
+   https://github.com/blocklistproject/Lists (alt-version/porn-nl.txt, last modified 2026-07-18,
+   commit 4f5fb53d6c5c2ed75d5378cdee12f640b0f6f2c7, SHA-256
+   5e876678921406025032ac6fa9908cfce98216f6af0f7c0cd8e74a334b232dd4; licence verified on the
+   repository on 2026-12-05: LICENSE = The Unlicense, copy in vendor/blocklistproject/)
+   Repository license: The Unlicense (public domain). The list file's own header
+   says "License: MIT". To respect both, we keep this notice:
+
+     Data from The Block List Project, https://github.com/blocklistproject/Lists
+     Released under The Unlicense; list header states MIT.
+     THE DATA IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+   Used in three ways: (a) as a cross-check ("BLP" in the basis column) for
+   domains we found independently; (b) as the only source of the automatic
+   keyword tier (data/keyword_matches.csv); (c) cleaned (tools/clean_blp.py,
+   removals in data/blp_removed.csv) as the "adult" list, which is also merged
+   into the "extended" and "max" lists.
+
+Lists we checked but did NOT copy from (licence not compatible with CC0, or none stated):
+   - hagezi/dns-blocklists: GPL-3.0 (copyleft)
+   - OISD (sjhgvr/oisd): GPL-3.0 (copyleft)
+   - StevenBlack/hosts: MIT, but its adult extension aggregates third-party lists with their own terms
+   - NextDNS blocklists: third-party lists; no licence for redistribution stated

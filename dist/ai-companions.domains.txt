@@ -1,0 +1,78 @@
+# Title: Stillguard open blocklist - ai-companions (domains)
+# Description: Category B only: NSFW AI companion / AI girlfriend / NSFW character chat (core tier)
+# Version: 2026.12.05
+# Last modified: 2026-12-06
+# Entries: 65
+# License: CC0-1.0 (public domain dedication). Includes data from
+#   Aegis blocklist (CC0-1.0) and The Block List Project (Unlicense/MIT;
+#   porn list, commit 4f5fb53d, 2026-07-18, cleaned: tools/clean_blp.py).
+#   See sources.md and LICENSE-THIRD-PARTY in the repository.
+# Homepage: https://stillguard.restnotelabs.com/lists/
+# False positive? Email hello@restnotelabs.com.
+# This list blocks access; it is not a judgement of anyone who uses these sites.
+#
+ai-pornchat.com
+ai-sex-chat.net
+ai-sexchat.com
+ai-sexting.com
+aigf.club
+aigf.live
+aigirlfriend.baby
+aigirlfriend.com
+aigirlfriend.wtf
+aihentaichat.com
+botify.ai
+candy.ai
+candyai.com
+characterhub.org
+charstar.ai
+chatgpt-girlfriend.com
+chub.ai
+crushon.ai
+crushonai.com
+darlink.ai
+dondi.ai
+dopple.ai
+dreamgf.ai
+eroplay.ai
+evaapp.ai
+fantasy.ai
+fantasygf.ai
+girlfriend.ai
+girlfriendgpt.com
+gptgirlfriend.online
+herahaven.com
+infatuated.ai
+janitorai.com
+joi.com
+joyland.ai
+juicychat.ai
+kupid.ai
+lovescape.com
+lustgf.ai
+muah.ai
+myanima.ai
+mydreamcompanion.com
+nastia.ai
+nectar.ai
+nextpart.ai
+nsfw-ai.chat
+nsfwcharacter.ai
+nsfwchat.ai
+ourdream.ai
+pephop.ai
+pornchat.ai
+romanticai.com
+sakura.fm
+secrets.ai
+sexchat.ai
+soulfun.ai
+spicyai.app
+spicychat.ai
+sweetai.chat
+swipey.ai
+thotchat.ai
+uncensored-ai.chat
+uncensored.ai
+venus.chub.ai
+xotic.ai

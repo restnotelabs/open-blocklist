@@ -1,0 +1,28 @@
+{
+ "duplicate": 1142,
+ "input_entries": 953393,
+ "input_lines": 953406,
+ "output_entries": 950636,
+ "removed_by_rule": {
+  "infrastructure": 22,
+  "institutional": 53,
+  "invalid-hostname": 196,
+  "our-excluded": 17,
+  "override": 118,
+  "substring": 1209
+ },
+ "removed_total": 1615,
+ "sha256": "5e876678921406025032ac6fa9908cfce98216f6af0f7c0cd8e74a334b232dd4",
+ "upstream_header": {
+  "description": "Adult content domains",
+  "entries": "953,393",
+  "format": "domains",
+  "homepage": "https://github.com/blocklistproject/Lists",
+  "https": "//github.com/blocklistproject/Lists",
+  "last modified": "2026-07-18 01:36:51 UTC",
+  "license": "MIT",
+  "title": "Porn Block List",
+  "url": ""
+ },
+ "www_folded": 1188
+}

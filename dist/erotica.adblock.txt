@@ -1,0 +1,45 @@
+! Title: Stillguard open blocklist - erotica (adblock)
+! Description: Category C only: Audio and written erotica platforms (core tier)
+! Version: 2026.12.05
+! Last modified: 2026-12-06
+! Entries: 32
+! License: CC0-1.0 (public domain dedication). Includes data from
+!   Aegis blocklist (CC0-1.0) and The Block List Project (Unlicense/MIT;
+!   porn list, commit 4f5fb53d, 2026-07-18, cleaned: tools/clean_blp.py).
+!   See sources.md and LICENSE-THIRD-PARTY in the repository.
+! Homepage: https://stillguard.restnotelabs.com/lists/
+! False positive? Email hello@restnotelabs.com.
+! This list blocks access; it is not a judgement of anyone who uses these sites.
+!
+||1sexstories.com^
+||99eroticstories.com^
+||adult-fanfiction.org^
+||adultfanfiction.org^
+||aierotica.com^
+||audiodesires.com^
+||audioerotica.com^
+||bdsmlibrary.com^
+||bellesa.co^
+||bloomstories.com^
+||chyoa.com^
+||dipseastories.com^
+||eroticastories.com^
+||eroticaudio.com^
+||eroticstories.com^
+||femtasy.com^
+||fictionmania.tv^
+||freesexstories.com^
+||hentai-foundry.com^
+||indiansexstories2.net^
+||literotica.com^
+||lushstories.com^
+||mcstories.com^
+||naughtystories.com^
+||nifty.org^
+||sexstories.com^
+||sexstories.net^
+||sexstoriespost.com^
+||sexstory.cc^
+||soundgasm.net^
+||storiesonline.net^
+||tryquinn.com^

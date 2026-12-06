@@ -1,0 +1,8 @@
+# Large lists ship as GitHub Release assets, not in git (see README "Where to get them").
+data/adult_blp.txt
+dist/adult.*
+dist/extended.*
+dist/max.*
+vendor/blocklistproject/raw/porn-nl.txt
+.DS_Store
+__pycache__/
